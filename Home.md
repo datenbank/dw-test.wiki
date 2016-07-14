@@ -11,4 +11,4 @@ Build with Gradle:
 
 Run the application, and display the usage options:
   
-    >test.batestt -h
+    >test.bat -h

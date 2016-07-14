@@ -5,6 +5,8 @@ Requirements:
 * Java
 * JDBC drivers of choice (jtds and oracle included in build)
 
+The Toolkit is written Groovy, hence is able to run on any Java platform and connect to databases supported by JDBC.
+
 Build with Gradle:   
 
      >gradlew fatJar
@@ -12,3 +14,6 @@ Build with Gradle:
 Run the application, and display the usage options:
   
     >test.bat -h
+
+
+# Techno

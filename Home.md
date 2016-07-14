@@ -22,7 +22,7 @@ Or equalivant:
 
 # Configure
 
-The conf.txt file let you setup connections, and driver to source and target databases. Also the model name Can be setup. The file holds information about tables, columns and mapping between source and target. This is used to generate test cases through the scripts placed in the Script folder.
+The conf.txt file let you setup connections, and driver to source and target databases. Also the model name can be setup. The file holds information about tables, columns and mapping between source and target in your environment. This is used to generate test cases through the scripts placed in the Script folder. Some common test cases are all ready provided for you, but you can ude this facility to implement your own tests. The path is a reference to the install directory.
 
     path=C:/Users/kha/Desktop/dw-test/
     model=model.csv

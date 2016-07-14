@@ -33,7 +33,12 @@ The conf.txt file let you setup connections, and driver to source and target dat
 
 
 # Test Cases
+The following will describe how a test case is made.
 ## Queries
+There is Source folder where queries for the source connection is put. The Target folder holds queries for the target connection. A test case is a set of queries with the same name for example test1.sql, put in both the Target and the Source folder holding a query to create a specifik output. Each query is executed upon request and the result is put in a file (.csv) in the subdirectory Result for both the Source and Target folder.
+
+Then at the compare phase the result files of a test case is compared, and any differences are reported.
+
 ## Hooks
 ## Static Test Data
 

@@ -1,8 +1,8 @@
  Build with Gradle:   
  
-   gradlew fatJar
+    gradlew fatJar
 
 
 Run the application, and display the usage options:
   
-  test.bat -h
+    test.bat -h

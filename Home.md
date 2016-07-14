@@ -31,5 +31,12 @@ The conf.txt file let you setup connections, and driver to source and target dat
     sourceDriver=net.sourceforge.jtds.jdbc.Driver
     targetDriver=net.sourceforge.jtds.jdbc.Driver
 
+
+# Test Cases
+## Queries
+## Hooks
+## Static Test Data
+
+# Scripts
     
 

@@ -15,4 +15,8 @@ Run the application, and display the usage options:
   
     >test.bat -h
 
+Or equalivant:
+    >java -jar ./build/lib/dw-test.jar -h
+
+
 

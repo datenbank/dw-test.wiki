@@ -20,4 +20,16 @@ Or equalivant:
     >java -jar ./build/lib/dw-test.jar -h
 
 
+# Configure
+
+The conf.txt file let you setup connections to source and target databases.
+
+    path=C:/Users/kha/Desktop/dw-test/
+    model=model.csv
+    source=jdbc:jtds:sqlserver://localhost:1433/MFI3Graenseflade;instance=MSSQL2014;user=test;password=testtest
+    target=jdbc:jtds:sqlserver://localhost:1433/MFI3Graenseflade;instance=MSSQL2014;user=test;password=testtest
+    sourceDriver=net.sourceforge.jtds.jdbc.Driver
+    targetDriver=net.sourceforge.jtds.jdbc.Driver
+
+    
 

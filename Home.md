@@ -16,4 +16,3 @@ Run the application, and display the usage options:
     >test.bat -h
 
 
-# Techno

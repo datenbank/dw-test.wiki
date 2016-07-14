@@ -44,6 +44,7 @@ Before and after an target query is made a commandline script can be executed by
 
 This can be used to setup and cleanup after a test. ETL rutines can be started to establish a certain condition etc.
 ## Static Test Data
+If no source database exists or the test depends on static data, just put the data in the /Source/Result folder with the name [query file name].csv then the file can be used in the compare/test phase of the toolkit.
 
 # Scripts
     

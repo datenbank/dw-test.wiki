@@ -40,7 +40,7 @@ There is Source folder where queries for the source connection is put. The Targe
 Then at the compare phase the result files of a test case is compared, and any differences are reported.
 
 ## Hooks
-Before and after an target query is made a commandline script can be executed by naming the .bat file [query file name]_Before.bat or [query file name]_After.bat
+Before and after a target query is made a commandline script can be executed by naming the .bat file [query file name]_Before.bat or [query file name]_After.bat
 
 This can be used to setup and cleanup after a test. ETL rutines can be started to establish a certain condition etc.
 ## Static Test Data
